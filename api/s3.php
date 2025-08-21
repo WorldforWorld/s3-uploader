@@ -1,10 +1,10 @@
 <?php
-require 'vendor/autoload.php';
+require '../vendor/autoload.php';
 
 use Aws\S3\S3Client;
 use Dotenv\Dotenv;
 
-$dotenv = Dotenv::createImmutable(__DIR__);
+$dotenv = Dotenv::createImmutable(__DIR__ . '/..');
 $dotenv->load();
 
 function getS3Client() {

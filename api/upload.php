@@ -19,7 +19,8 @@ $tmpFile = $_FILES['file']['tmp_name'];
 $originalName = basename($_FILES['file']['name']);
 
 // Безопасное имя файла
-$filename = uniqid() . '_' . preg_replace('/[^a-zA-Z0-9._-]/', '_', $originalName);
+// $filename = uniqid() . '_' . preg_replace('/[^a-zA-Z0-9._-]/', '_', $originalName);
+$filename =  $originalName;
 
 try {
     // Загрузка файла в S3
